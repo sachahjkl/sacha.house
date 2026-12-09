@@ -117,7 +117,7 @@ func (app *App) projectsPage(writer http.ResponseWriter, request *http.Request) 
 	app.refreshStaleProjects()
 	featured, others := web.SplitProjects(projectViews(app.projects.Get().Projects))
 	data := web.ProjectsPageData{
-		PageData: app.page(request.URL.Path, "projects / sacha.house", "What I build: a web browser, a GUI toolkit, native clients, and everything else on my GitHub."),
+		PageData: app.page(request.URL.Path, "projects / sacha.house", "What I build: a programming language, a GUI toolkit, an operating system, desktop programs, and everything else on my GitHub."),
 		Identity: web.Me, Featured: featured, Others: others,
 	}
 	renderHTML(writer, request, web.ProjectsPage(data), http.StatusOK)
