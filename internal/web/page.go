@@ -217,7 +217,7 @@ type ProjectsPageData struct {
 }
 
 // featuredProjects names the repositories shown first, in order.
-var featuredProjects = [...]string{"wren", "papier", "gui_toolkit", "opencode_native", "lutin", "shojiwm-desktop"}
+var featuredProjects = [...]string{"formula", "trame", "lex", "modus", "tower", "wren", "papier"}
 
 // SplitProjects separates the featured projects, in their curated order, from the
 // others, which keep their order. A featured project that is missing is skipped.

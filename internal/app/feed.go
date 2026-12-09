@@ -86,7 +86,7 @@ func (app *App) llmsText(writer http.ResponseWriter, _ *http.Request) {
 	var output strings.Builder
 	output.WriteString("# sacha.house\n\n")
 	output.WriteString("> The personal website of " + web.Me.FullName + ", software engineer in France: projects, writing, career, and contact.\n\n")
-	output.WriteString("Featured projects: Wren, a web browser where WebAssembly runs everything; gui_toolkit, an immediate-mode GUI toolkit in Odin; native desktop clients.\n\n")
+	output.WriteString("Featured projects: Formula, a low-level, data-oriented programming language; Trame, an immediate-mode GUI toolkit in Formula; lex, a typed, lazy expression language; modus, an operating system sandboxed by default; Tower, a client for coding agents; Wren, a web browser where WebAssembly runs everything.\n\n")
 	output.WriteString("Contact: " + web.Me.Mail + ". GitHub: " + web.Me.GitHub + ". LinkedIn: " + web.Me.LinkedIn + ".\n\n")
 	output.WriteString("## Pages\n\n")
 	for _, page := range [...]struct{ path, title, description string }{

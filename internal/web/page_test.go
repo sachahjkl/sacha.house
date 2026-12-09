@@ -73,9 +73,9 @@ func TestNavLeavesAdminOutOfThePublicNavigation(t *testing.T) {
 
 func TestSplitProjectsKeepsCuratedAndCommitOrder(t *testing.T) {
 	featured, others := SplitProjects([]ProjectView{
-		{Name: "dotfiles"}, {Name: "gui_toolkit"}, {Name: "nixconfig"}, {Name: "wren"},
+		{Name: "dotfiles"}, {Name: "wren"}, {Name: "nixconfig"}, {Name: "trame"},
 	})
-	if len(featured) != 2 || featured[0].Name != "wren" || featured[1].Name != "gui_toolkit" {
+	if len(featured) != 2 || featured[0].Name != "trame" || featured[1].Name != "wren" {
 		t.Fatalf("featured = %+v", featured)
 	}
 	if len(others) != 2 || others[0].Name != "dotfiles" || others[1].Name != "nixconfig" {
