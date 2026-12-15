@@ -217,7 +217,7 @@ func careerFR() CareerProfile {
 			{Name: "jav", URL: "https://github.com/sachahjkl/jav", Description: "CLI écrite en Rust pour apporter à l'écosystème Java une expérience cohérente proche de celle de la CLI .NET. Elle détecte les projets Maven, Gradle ou Java simples et unifie les commandes de création, build, test, exécution, nettoyage, diagnostic et mise à jour. Dix modèles couvrent les usages courants, de la console à Spring, avec un flake Nix généré par défaut pour fournir un environnement reproductible.", Stack: "Rust, Java, Maven, Gradle, Nix, GitHub Actions"},
 		},
 		Catalog: []CareerGroup{
-			{Title: "Logiciels de bureau", Items: []string{"atelier", "papier", "classeur", "inspecteur", "cliche", "feuille", "plume", "galerie", "ardoise", "socle", "shojiwm-desktop"}},
+			{Title: "Logiciels de bureau", Items: []string{"atelier", "papier", "classeur", "inspecteur", "cliche", "feuille", "plume", "galerie", "ardoise", "socle", "paravent"}},
 			{Title: "Applications et sites", Items: []string{"lanblaster.sacha.house", "froment.software", "chat.sacha.house", "wthhyb.sacha.house", "albumator", "clockin.sacha.house", "marketing.sacha.house", "button.sacha.house", "cool.sacha.house", "react-training.sacha.house"}},
 			{Title: "Outils et systèmes", Items: []string{"lex", "lexpkgs", "lpf", "modus-viewer", "nixconfig", "dotfiles", "jav", "dw", "MEGA_CLI", "subtitles-translater", "mrtg-autoinstall", "electrorustogram"}},
 			{Title: "Expérimentations", Items: []string{"htmx.sacha.house", "Rust Testground", "Win32 Trainer", "Rudimentary File Explorer"}},
