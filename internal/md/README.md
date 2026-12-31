@@ -11,6 +11,8 @@ The site is one Go binary. templ renders the pages, Datastar adds progressive na
 
 - The career pages (`/resume`, `/cv`) default to English, because most readers are recruiters who read English.
   `?lang=fr` gives the French version. The data of both versions lives in `internal/web/career.go`.
+- The shared footer uses the page language for the statement about development in France. Its decorative flag is
+  an SVG because some systems do not render flag emoji.
 
 ## File Index
 

@@ -378,12 +378,18 @@ func TestPageLanguageAndCreatedDate(t *testing.T) {
 	if !strings.Contains(home.Body.String(), `<html lang="en">`) {
 		t.Fatalf("home language is not English: %s", home.Body.String())
 	}
+	if !strings.Contains(home.Body.String(), `<p class="site-footer-origin">Developed in France`) {
+		t.Error("English footer lacks the development location")
+	}
 
 	post := httptest.NewRecorder()
 	application.ServeHTTP(post, httptest.NewRequest(http.MethodGet, "/blog/hello", nil))
 	body := post.Body.String()
 	if !strings.Contains(body, `<html lang="fr">`) {
 		t.Fatalf("post language is not French: %s", body)
+	}
+	if !strings.Contains(body, `<p class="site-footer-origin">Développé en France`) {
+		t.Error("French footer lacks the development location")
 	}
 	if !strings.Contains(body, `created on 01/01/2025`) || strings.Contains(body, `created on 02/01/2026`) {
 		t.Fatalf("post creation date does not use CreatedAt: %s", body)
