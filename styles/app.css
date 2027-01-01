@@ -396,11 +396,6 @@ body {
 }
 
 /* Home */
-#services .btn {
-  white-space: normal;
-  overflow-wrap: anywhere;
-}
-
 .intro {
   display: grid;
   gap: 1.5rem;

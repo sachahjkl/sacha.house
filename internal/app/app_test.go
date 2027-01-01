@@ -218,22 +218,6 @@ func TestStaleProjectsCacheRefreshDoesNotBlockStartup(t *testing.T) {
 	}
 }
 
-func TestServiceLinks(t *testing.T) {
-	application := newTestApp(t)
-	for path, links := range map[string][]string{
-		"/":         {`id="services"`, `href="mailto:contact@froment.software"`},
-		"/llms.txt": {"https://sacha.house/#services", "contact@froment.software"},
-	} {
-		recorder := httptest.NewRecorder()
-		application.ServeHTTP(recorder, httptest.NewRequest(http.MethodGet, path, nil))
-		for _, link := range append(links, "https://cal.com/sachahjkl") {
-			if !strings.Contains(recorder.Body.String(), link) {
-				t.Errorf("%s misses %q", path, link)
-			}
-		}
-	}
-}
-
 func TestHomeShowsTheLatestPosts(t *testing.T) {
 	application := newTestApp(t)
 	recorder := httptest.NewRecorder()

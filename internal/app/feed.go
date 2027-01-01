@@ -91,7 +91,6 @@ func (app *App) llmsText(writer http.ResponseWriter, _ *http.Request) {
 	output.WriteString("## Pages\n\n")
 	for _, page := range [...]struct{ path, title, description string }{
 		{"/", "Home", "Who " + web.Me.FullName + " is, featured projects, and the latest posts."},
-		{"/#services", "Services", "Custom business software development and modernization. Email contact@froment.software or [book a call](https://cal.com/sachahjkl)."},
 		{"/about", "About", "Biography, career, education, and contact details."},
 		{"/projects", "Projects", "Every public project, with the featured ones first."},
 		{"/resume", "Résumé", "One-page résumé, in English; add ?lang=fr for French."},

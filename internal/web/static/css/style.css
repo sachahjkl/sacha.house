@@ -744,19 +744,6 @@
   .resize {
     resize: both;
   }
-  .scroll-mt-6 {
-    scroll-margin-top: calc(var(--spacing) * 6);
-  }
-  .gap-6 {
-    gap: calc(var(--spacing) * 6);
-  }
-  .space-y-3 {
-    :where(& > :not(:last-child)) {
-      --tw-space-y-reverse: 0;
-      margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
-      margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
-    }
-  }
   .rounded {
     border-radius: 0.25rem;
   }
@@ -850,11 +837,6 @@
     transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
     transition-duration: var(--tw-duration, var(--default-transition-duration));
-  }
-  .min-\[52rem\]\:grid-cols-2 {
-    @media (width >= 52rem) {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
   }
 }
 @layer base {
@@ -1155,10 +1137,6 @@ body {
   .panes {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-}
-#services .btn {
-  white-space: normal;
-  overflow-wrap: anywhere;
 }
 .intro {
   display: grid;
@@ -1899,11 +1877,6 @@ html, * {
   syntax: "*";
   inherits: false;
 }
-@property --tw-space-y-reverse {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
-}
 @property --tw-border-style {
   syntax: "*";
   inherits: false;
@@ -2085,7 +2058,6 @@ html, * {
       --tw-rotate-z: initial;
       --tw-skew-x: initial;
       --tw-skew-y: initial;
-      --tw-space-y-reverse: 0;
       --tw-border-style: solid;
       --tw-font-weight: initial;
       --tw-shadow: 0 0 #0000;
