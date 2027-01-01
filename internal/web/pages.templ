@@ -17,6 +17,7 @@ templ HomeContent(data HomePageData) {
 				<p>I'm a software engineer in France. At work I take on the foundational jobs: framework migrations, faster tests and CI, performance, design systems. I measure before acting.</p>
 				<p>At home I build my own tools, from a programming language to an operating system, and I run them on my own homelab.</p>
 				<p class="actions">
+					<a class="btn" href="/#services">services</a>
 					<a class="btn" href={ templ.SafeURL(data.Resume) }>@Icon("page-facing-up")
 résumé</a>
 					<a class="btn" href={ templ.SafeURL(data.CV) }>full cv</a>
@@ -26,6 +27,27 @@ shoot me an email</a>
 				<p class="meta">Will reply asap.</p>
 			</div>
 			<picture class="poster"><img src="/static/c-omrade.jpg" width="1000" height="1305" alt="Poster of two hands holding up The C Programming Language" fetchpriority="high"/></picture>
+		</section>
+		<section id="services" class="pane pane-wide scroll-mt-6">
+			<h2 class="pane-title">services</h2>
+			<div class="grid gap-6 min-[52rem]:grid-cols-2">
+				<div class="space-y-3">
+					<h3 class="font-bold">business software</h3>
+					<p><strong>Custom development.</strong> I build desktop apps, web apps and internal tools that automate tasks or connect your systems.</p>
+					<p><strong>Modernization.</strong> I rewrite your software to make it faster and easier to use. I migrate your data and compare task times before and after the rewrite.</p>
+					<p>You get the source code, automated tests, installation instructions, user and maintenance guides, and a license.</p>
+				</div>
+				<div lang="fr" class="space-y-3">
+					<h3 class="font-bold">logiciels métier</h3>
+					<p><strong>Création sur commande.</strong> Je développe des applications de bureau, des applications web et des outils internes qui automatisent vos tâches ou relient vos systèmes.</p>
+					<p><strong>Rénovation.</strong> Je réécris votre logiciel pour le rendre plus rapide et plus simple à utiliser. Je migre vos données et je compare la durée des mêmes tâches avant et après la réécriture.</p>
+					<p>Vous recevez le code source, les tests automatisés, les instructions d’installation, les guides d’utilisation et de maintenance et une licence.</p>
+				</div>
+			</div>
+			<p class="actions">
+				<a class="btn" href="mailto:contact@froment.software">contact@froment.software</a>
+				<a class="btn" href="https://cal.com/sachahjkl">book a call / <span lang="fr">prendre rendez-vous</span></a>
+			</p>
 		</section>
 		<div class="panes">
 			if len(data.Projects) > 0 {
