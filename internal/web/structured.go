@@ -31,13 +31,17 @@ func person() object {
 	}
 }
 
+func HomeDescription() string {
+	return Me.FullName + ", software engineer in France. Custom business software development and modernization, personal projects, writing and contact details."
+}
+
 func website() object {
 	return object{
 		"@type":       "WebSite",
 		"@id":         websiteID,
 		"url":         SiteURL + "/",
 		"name":        "sacha.house",
-		"description": Me.FullName + ", software engineer. Projects, writing, and how to reach me.",
+		"description": HomeDescription(),
 		"author":      object{"@id": personID},
 		"publisher":   object{"@id": personID},
 		"potentialAction": object{
@@ -48,9 +52,14 @@ func website() object {
 	}
 }
 
-// HomeStructuredData describes the home page: the site and its author.
+// HomeStructuredData describes the site, its author and his services.
 func HomeStructuredData() any {
-	return graph(website(), person())
+	return graph(website(), person(), object{
+		"@type":       "Service",
+		"url":         SiteURL + "/#services",
+		"provider":    object{"@id": personID},
+		"serviceType": []string{"Custom business software development", "Business software modernization"},
+	})
 }
 
 // ProfileStructuredData describes a page about the author, such as /about.

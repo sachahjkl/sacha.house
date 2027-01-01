@@ -38,7 +38,7 @@ func (app *App) home(writer http.ResponseWriter, request *http.Request) {
 	all := projectViews(app.projects.Get().Projects)
 	featured, _ := web.SplitProjects(all)
 	data := web.HomePageData{
-		PageData: app.page(request.URL.Path, web.Me.FullName+" / sacha.house", web.Me.FullName+", software engineer. Projects, writing, and how to reach me."),
+		PageData: app.page(request.URL.Path, web.Me.FullName+" / sacha.house", web.HomeDescription()),
 		Mail:     web.Me.Mail, CV: web.Me.CurriculumVitae, Resume: "/resume",
 		Projects: featured[:min(len(featured), homeProjects)], ProjectCount: len(all),
 		Posts: app.latestPosts(homePosts),
